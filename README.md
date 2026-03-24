@@ -1,42 +1,37 @@
-# OpenCV
+# 🎯 Face Detection Controlled Servo (Arduino + OpenCV)
 
-OpenCV (Open Source Computer Vision Library) is an open-source computer vision and machine learning software library. It provides a comprehensive set of tools for image and video processing, including object detection, face recognition, and more.
+## 📌 Project Overview
+This project integrates **OpenCV (Python)** with **Arduino** to control a servo motor based on face detection.
 
-## Installation
+- When a face is detected → Servo rotates
+- When no face is detected → Servo returns to initial position
 
-### Prerequisites
-- Python 3.x
-- pip
+This project combines **computer vision + embedded systems**.
 
-### Install via pip
-```bash
-pip install opencv-python
-```
+---
 
-For full functionality, including video processing:
-```bash
-pip install opencv-python opencv-contrib-python
-```
+## 🛠️ Technologies Used
+- Python 3
+- OpenCV
+- PySerial
+- Arduino
+- Servo Motor
 
-## Usage
+---
 
-### Basic Example
-```python
-import cv2
+## ⚙️ Hardware Requirements
+- Arduino (UNO/Nano/Mega)
+- Servo Motor (SG90)
+- USB Cable
+- Webcam
 
-# Load an image
-img = cv2.imread('image.jpg')
+---
 
-# Display the image
-cv2.imshow('Image', img)
-cv2.waitKey(0)
-cv2.destroyAllWindows()
-```
+## 🔌 Wiring
+| Servo Wire | Arduino |
+|-----------|--------|
+| Red       | 5V     |
+| Brown/Black | GND   |
+| Yellow/Orange | Pin 9 |
 
-## Contributing
-
-Contributions are welcome! Please fork the repository and submit a pull request.
-
-## License
-
-This project is licensed under the Apache 2.0 License - see the [LICENSE](LICENSE) file for details.
+---
